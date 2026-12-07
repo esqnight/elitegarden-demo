@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ELITE GARDEN — студия цветов и подарков, Ужур и п. Солнечный (демо)</title>
+<meta name="description" content="ELITE GARDEN — авторские букеты с бережной доставкой по Ужуру и п. Солнечный. Фото букета перед отправкой.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{hd:['"Playfair Display"','serif'],sans:['"Plus Jakarta Sans"','sans-serif']}}}}</script>
+<style>
+:root{color-scheme:dark}
+html{scroll-behavior:smooth}body{background:#0D1712;color:#F9F6F0}
+::selection{background:#D4AF37;color:#0D1712}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}.rv.in{opacity:1;transform:none}
+.kb{animation:kb 24s ease-in-out infinite alternate}@keyframes kb{to{transform:scale(1.12)}}
+.mq{display:flex;width:max-content;animation:mq 40s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+.card{background:rgba(255,255,255,.03);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(212,175,55,.2);transition:all .3s}.card:hover{box-shadow:0 0 30px rgba(212,175,55,.18);border-color:rgba(212,175,55,.6)}.msol{background:#101D16!important;backdrop-filter:none}
+.glass{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(20,34,27,.6);border:1px solid rgba(212,175,55,.2)}
+.fld{width:100%;border:1px solid rgba(212,175,55,.25);background:#14221B;color:#F9F6F0;border-radius:.8rem;padding:.75rem .95rem;font-size:.9rem;outline:none}.fld:focus{border-color:#D4AF37}.fld::placeholder{color:#A8B0A6}
+.btn{border-radius:.7rem;padding:.9rem 1.7rem;font-weight:600;font-size:.9rem;transition:.25s;display:inline-flex;gap:.5rem;align-items:center;justify-content:center;text-align:center}
+.bg-g{background:#D4AF37;color:#0D1712;box-shadow:0 0 25px rgba(212,175,55,.3)}.bg-g:hover{background:#E4C45A;box-shadow:0 0 35px rgba(212,175,55,.45)}
+.bo-g{border:1px solid #D4AF37;color:#D4AF37}.bo-g:hover{background:rgba(212,175,55,.12)}
+.tab{border:1px solid rgba(212,175,55,.25);color:#A8B0A6;border-radius:999px;padding:.55rem 1.2rem;font-size:.82rem;white-space:nowrap;transition:.2s}.tab:hover{color:#F9F6F0}.tab.on{background:#D4AF37;color:#0D1712;border-color:#D4AF37;font-weight:600}
+.sel{border:1px solid rgba(212,175,55,.2);border-radius:1rem;padding:1.1rem;text-align:left;transition:.25s;background:rgba(20,34,27,.6);backdrop-filter:blur(10px)}.sel:hover{border-color:#D4AF37}.sel[aria-pressed=true]{background:#D4AF37;color:#0D1712;border-color:#D4AF37}.sel[aria-pressed=true] span{color:#0D1712}
+.sz{border:1px solid rgba(212,175,55,.25);border-radius:.8rem;padding:.65rem .4rem;text-align:center;font-size:.8rem;flex:1;transition:.2s}.sz[aria-pressed=true]{background:#D4AF37;color:#0D1712;border-color:#D4AF37}.sz[aria-pressed=true] span{color:#0D1712}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:4px;border-radius:4px;background:rgba(212,175,55,.3);outline:none}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:#D4AF37;border:4px solid #0D1712;box-shadow:0 0 0 1px #D4AF37;cursor:pointer}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#D4AF37;border:4px solid #0D1712;cursor:pointer}
+.line{height:1px;background:linear-gradient(90deg,#D4AF37,transparent)}
+@media(prefers-reduced-motion:reduce){.rv{transition:none;opacity:1;transform:none}.kb,.mq{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="font-sans antialiased">
+
+<header class="fixed top-0 inset-x-0 z-30 backdrop-blur-md bg-[#0D1712]/60 border-b border-[#D4AF37]/20">
+<div class="text-[10px] text-center py-1 text-[#D4AF37]/80 tracking-wide border-b border-[#D4AF37]/10 px-2">Демонстрационный макет. Не является официальным сайтом ELITE GARDEN</div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center gap-5">
+<a href="#top" class="font-hd text-xl sm:text-2xl font-bold tracking-[.18em]">ELITE <span class="text-[#D4AF37]">GARDEN</span></a>
+<nav class="hidden lg:flex gap-8 text-sm ml-8 text-[#A8B0A6]"><a href="#catalog" class="hover:text-[#D4AF37] transition">Каталог</a><a href="#picker" class="hover:text-[#D4AF37] transition">Подбор</a><a href="#delivery" class="hover:text-[#D4AF37] transition">Доставка</a><a href="#reviews" class="hover:text-[#D4AF37] transition">Отзывы</a><a href="#contacts" class="hover:text-[#D4AF37] transition">Контакты</a></nav>
+<div class="ml-auto hidden md:block text-right leading-tight"><a href="tel:+79233454533" class="text-sm font-semibold hover:text-[#D4AF37] transition">+7 (923) 345-45-33</a><div class="text-[11px] text-[#A8B0A6]">Пн–Чт, Вс 9–21 · Пт–Сб 9–22</div></div>
+<button id="cartBtn" aria-label="Открыть корзину" class="relative ml-auto md:ml-0 w-11 h-11 rounded-full border border-[#D4AF37]/60 text-[#D4AF37] grid place-items-center hover:bg-[#D4AF37] hover:text-[#0D1712] transition">
+<svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+<span id="cartCount" class="absolute -top-1.5 -right-1.5 min-w-5 h-5 px-1 rounded-full bg-[#D4AF37] text-[#0D1712] text-[11px] font-bold grid place-items-center">0</span></button>
+</div></header>
+
+<main id="top">
+<section class="relative min-h-screen flex items-center overflow-hidden bg-[#0D1712]">
+<img src="https://images.pexels.com/photos/1158961/pexels-photo-1158961.jpeg?auto=compress&cs=tinysrgb&w=1600" data-f="https://loremflickr.com/1600/1000/bouquet,roses?lock=9|https://images.pexels.com/photos/23439641/pexels-photo-23439641.jpeg?auto=compress&cs=tinysrgb&w=1600" onerror="fb(this)" alt="" class="kb absolute inset-0 w-full h-full object-cover">
+<div class="absolute inset-0 bg-gradient-to-r from-[#0D1712] via-[#0D1712]/85 to-[#0D1712]/40"></div>
+<div class="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#0D1712] to-transparent"></div>
+<div class="relative max-w-7xl mx-auto px-4 sm:px-6 w-full pt-36 pb-28">
+<div class="max-w-3xl rv">
+<div class="flex items-center gap-4"><span class="w-12 h-px bg-[#D4AF37]"></span><span class="font-hd text-lg sm:text-xl tracking-[.4em] text-[#D4AF37]">ELITE GARDEN</span></div>
+<p class="mt-2 text-xs tracking-[.3em] uppercase text-[#A8B0A6]">Студия цветов и подарков</p>
+<h1 class="font-hd font-bold text-5xl md:text-7xl leading-[1.03] text-[#F9F6F0] mt-8"><span class="text-[#D4AF37]">Авторские букеты</span> с бережной доставкой по Ужуру и п. Солнечный</h1>
+<p class="mt-7 text-[#F9F6F0]/75 max-w-xl text-lg leading-relaxed">Передаём любовь через цветы. Бесплатная доставка от 3 000 ₽ и фото готового букета в мессенджер до выезда курьера.</p>
+<div class="mt-10 flex flex-wrap gap-4"><a href="#catalog" class="btn bg-g px-8">Выбрать букет</a><a href="#picker" class="btn bo-g px-8">Собрать под ваш бюджет</a></div>
+<p class="mt-8 text-sm text-[#A8B0A6]"><span class="text-[#D4AF37] tracking-widest">★★★★★</span> &nbsp;Рейтинг 5,0 · 41 отзыв ВКонтакте</p>
+</div></div></section>
+
+<div class="border-y border-[#D4AF37]/20 bg-[#14221B] py-4 overflow-hidden" aria-label="Преимущества"><div class="mq" id="mq"></div></div>
+
+<section id="catalog" class="relative overflow-hidden"><div class="absolute -top-40 -left-40 w-[30rem] h-[30rem] rounded-full bg-[#D4AF37] blur-[140px] opacity-20 pointer-events-none"></div><div class="absolute bottom-0 -right-48 w-[30rem] h-[30rem] rounded-full bg-[#10B981] blur-[140px] opacity-20 pointer-events-none"></div><div class="relative max-w-7xl mx-auto px-4 sm:px-6 py-24">
+<div class="rv"><p class="text-xs tracking-[.3em] uppercase text-[#D4AF37]">Каталог</p><h2 class="font-hd font-bold text-4xl md:text-5xl mt-3">Букеты и композиции</h2><div class="line w-32 mt-5"></div>
+<p class="text-xs text-[#A8B0A6] mt-4 max-w-md">Примеры для демонстрации, состав и цены уточняются у флориста. Цена указана за размер S.</p></div>
+<div id="tabs" class="flex gap-2 overflow-x-auto py-8"></div>
+<div id="grid" class="grid grid-cols-1 min-[480px]:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+</div></section>
+
+<section id="picker" class="relative py-24 bg-[#14221B] border-y border-[#D4AF37]/20 overflow-hidden">
+<div class="absolute -top-40 -right-40 w-[30rem] h-[30rem] rounded-full bg-[#D4AF37] blur-[140px] opacity-20 pointer-events-none"></div><div class="absolute -bottom-48 -left-40 w-[30rem] h-[30rem] rounded-full bg-[#10B981] blur-[140px] opacity-20 pointer-events-none"></div>
+<div class="relative max-w-5xl mx-auto px-4 sm:px-6">
+<div class="text-center rv"><p class="text-xs tracking-[.3em] uppercase text-[#D4AF37]">Подбор за 30 секунд</p><h2 class="font-hd font-bold text-4xl md:text-5xl mt-3">Соберём букет под ваш бюджет</h2></div>
+<div class="mt-12"><h3 class="text-xs tracking-[.2em] uppercase text-[#A8B0A6] mb-3">Повод</h3><div id="occ" class="grid grid-cols-2 md:grid-cols-4 gap-3"></div></div>
+<div class="mt-10 glass rounded-2xl p-6 sm:p-8"><label for="bud" class="flex justify-between items-baseline text-xs tracking-[.2em] uppercase text-[#A8B0A6]">Бюджет<output id="budOut" class="font-hd text-3xl text-[#D4AF37] normal-case tracking-normal"></output></label>
+<input id="bud" type="range" min="1500" max="10000" step="100" value="4000" class="mt-6"><div class="flex justify-between text-[11px] text-[#A8B0A6] mt-3"><span>1 500 ₽</span><span>10 000 ₽</span></div></div>
+<div id="pickRes" class="mt-8"></div>
+</div></section>
+
+<section id="delivery" class="relative overflow-hidden"><div class="absolute top-10 -right-48 w-[30rem] h-[30rem] rounded-full bg-[#10B981] blur-[140px] opacity-20 pointer-events-none"></div><div class="absolute -bottom-40 -left-40 w-[30rem] h-[30rem] rounded-full bg-[#D4AF37] blur-[140px] opacity-20 pointer-events-none"></div><div class="relative max-w-7xl mx-auto px-4 sm:px-6 py-24">
+<div class="rv"><p class="text-xs tracking-[.3em] uppercase text-[#D4AF37]">Ужур и ЗАТО п. Солнечный</p><h2 class="font-hd font-bold text-4xl md:text-5xl mt-3">Доставка без сюрпризов</h2><div class="line w-32 mt-5"></div></div>
+<div class="grid md:grid-cols-3 gap-5 mt-12">
+<div class="rv card rounded-2xl p-8"><div class="font-hd text-5xl text-[#D4AF37]">0 ₽</div><h3 class="font-semibold mt-4">Заказ от 3 000 ₽</h3><p class="text-sm text-[#A8B0A6] mt-2 leading-relaxed">Бесплатная доставка по Ужуру и п. Солнечный. Для заказов до 3 000 ₽ доставка стоит 300 ₽.</p></div>
+<div class="rv card rounded-2xl p-8"><div class="font-hd text-5xl text-[#D4AF37]">Фото</div><h3 class="font-semibold mt-4">Перед отправкой</h3><p class="text-sm text-[#A8B0A6] mt-2 leading-relaxed">Присылаем фотоотчёт готового букета в мессенджер, прежде чем курьер выедет к получателю.</p></div>
+<div class="rv card rounded-2xl p-8"><div class="font-hd text-5xl text-[#D4AF37]">3%</div><h3 class="font-semibold mt-4">Кэшбэк с заказа</h3><p class="text-sm text-[#A8B0A6] mt-2 leading-relaxed">Начисляется автоматически, можно использовать при следующих покупках.</p></div></div>
+<div class="rv glass rounded-2xl p-8 mt-5"><h3 class="font-hd text-2xl">Доставка в сёла района</h3><p class="text-sm text-[#A8B0A6] mt-1">Стоимость из группы ВКонтакте. Актуальные цены уточняйте по телефону.</p><div id="vill" class="flex flex-wrap gap-2 mt-5"></div></div>
+</div></section>
+
+<section id="reviews" class="relative overflow-hidden bg-[#14221B] border-y border-[#D4AF37]/20 py-24"><div class="absolute -top-48 -left-40 w-[30rem] h-[30rem] rounded-full bg-[#D4AF37] blur-[140px] opacity-20 pointer-events-none"></div><div class="absolute -bottom-48 right-0 w-[30rem] h-[30rem] rounded-full bg-[#10B981] blur-[140px] opacity-20 pointer-events-none"></div><div class="relative max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-[.8fr_2.2fr] gap-12 items-start">
+<div class="rv"><p class="text-xs tracking-[.3em] uppercase text-[#D4AF37]">Отзывы</p><h2 class="font-hd font-bold text-4xl md:text-5xl mt-3">Нас рекомендуют</h2>
+<div class="mt-8 flex items-end gap-4"><span class="font-hd text-7xl text-[#D4AF37] leading-none">5,0</span><span class="pb-2 text-sm text-[#A8B0A6]"><span class="text-[#D4AF37] tracking-widest block">★★★★★</span>на основе 41 отзыва ВКонтакте</span></div>
+<a href="https://vk.com/club217558676" target="_blank" rel="noopener" class="btn bo-g mt-8">Все отзывы в ВК</a></div>
+<div id="rvs" class="grid sm:grid-cols-3 gap-5"></div></div></section>
+</main>
+
+<footer id="contacts" class="relative overflow-hidden bg-[#0D1712] pt-20 pb-10"><div class="absolute -top-48 -right-40 w-[30rem] h-[30rem] rounded-full bg-[#D4AF37] blur-[140px] opacity-20 pointer-events-none"></div><div class="relative max-w-7xl mx-auto px-4 sm:px-6">
+<div class="font-hd font-bold text-4xl sm:text-6xl tracking-[.15em]">ELITE <span class="text-[#D4AF37]">GARDEN</span></div>
+<p class="font-hd italic text-xl text-[#A8B0A6] mt-3">Передаём любовь через цветы</p><div class="line mt-10"></div>
+<div class="grid md:grid-cols-3 gap-10 text-sm mt-10">
+<div><h3 class="text-xs tracking-[.2em] uppercase text-[#D4AF37] mb-3">Адреса</h3><p class="text-[#A8B0A6] leading-relaxed">г. Ужур, ул. Победы Социализма, 80 ст.1<br>п. Солнечный, ул. Солнечная, 1<br>п. Солнечный, ул. Неделина, 18г (Центральная площадь, напротив ДКРА)</p></div>
+<div><h3 class="text-xs tracking-[.2em] uppercase text-[#D4AF37] mb-3">Режим работы</h3><p class="text-[#A8B0A6] leading-relaxed">Пн–Чт, Вс: 09:00–21:00<br>Пт–Сб: 09:00–22:00</p></div>
+<div><h3 class="text-xs tracking-[.2em] uppercase text-[#D4AF37] mb-3">Связь</h3><a class="block text-2xl font-hd font-semibold hover:text-[#D4AF37] transition" href="tel:+79233454533">+7 (923) 345-45-33</a><a class="block mt-2 underline underline-offset-4 text-[#A8B0A6] hover:text-[#D4AF37]" target="_blank" rel="noopener" href="https://vk.com/club217558676">Группа ВКонтакте</a><button id="polBtn2" class="mt-2 underline underline-offset-4 text-[#A8B0A6] hover:text-[#D4AF37]">Политика конфиденциальности</button></div></div>
+<p class="mt-14 text-xs text-[#A8B0A6]/60">Демонстрационный проект для обсуждения с владельцем. Не является официальным сайтом компании. Стоковые фото: Pexels, LoremFlickr.</p></div></footer>
+
+<a href="tel:+79233454533" class="fixed bottom-5 left-5 z-20 btn bg-g shadow-2xl md:hidden">Позвонить</a>
+<div id="ov" class="fixed inset-0 z-40 bg-black/60 hidden"></div>
+<aside id="drawer" class="fixed top-0 right-0 bottom-0 z-50 w-full max-w-md bg-[#0D1712] border-l border-[#D4AF37]/20 shadow-2xl translate-x-full transition-transform duration-300 flex flex-col" aria-label="Корзина">
+<div class="flex items-center justify-between px-5 h-16 border-b border-[#D4AF37]/20"><h2 class="font-hd text-2xl">Корзина</h2><button id="closeCart" class="text-2xl px-2 hover:text-[#D4AF37]" aria-label="Закрыть">×</button></div>
+<div id="drawerBody" class="flex-1 overflow-y-auto p-5"></div></aside>
+<div id="modal" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-black/70"><div class="card msol rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto relative"><button id="mClose" class="absolute top-3 right-4 z-10 w-9 h-9 rounded-full glass text-xl hover:text-[#D4AF37]" aria-label="Закрыть">×</button><div id="mBody"></div></div></div>
+
+<script>
+function fb(i){const l=(i.dataset.f||'').split('|').filter(Boolean);if(l.length){i.dataset.f=l.slice(1).join('|');i.src=l[0]}else i.style.display='none'}
+const PX=id=>`https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=800`;
+const LF=(t,n)=>`https://loremflickr.com/800/1000/${t}?lock=${n}`;
+const SAFE=PX(1158961);
+const P=[
+{id:1,n:'Нежное облако',c:'a',p:2650,s:'Пионовидные хризантемы, гипсофила, нежная упаковка',u:PX(23439641),f:LF('peony',1)+'|'+SAFE,b:'Авторский'},
+{id:2,n:'Солнечный октябрь',c:'a',p:3700,s:'Жёлтые хризантемы, эустома, эвкалипт',u:PX(23439640),f:LF('yellow,flowers',2)+'|'+SAFE,b:'Авторский'},
+{id:3,n:'Алый закат',c:'r',p:4000,s:'Хризантемы, кустовые розы, сезонная зелень',u:PX(23439639),f:LF('chrysanthemum',3)+'|'+SAFE,b:'Хит'},
+{id:4,n:'Жемчужный рассвет',c:'r',p:4800,s:'Белые и розовые хризантемы, роза, эвкалипт',u:PX(18652865),f:LF('pink,roses',4)+'|'+SAFE,b:'Авторский'},
+{id:5,n:'21 красная роза',c:'r',p:5520,s:'21 роза, эвкалипт, плёнка и лента',u:PX(18652864),f:LF('red,roses',5)+'|'+SAFE,b:'Хит'},
+{id:6,n:'Корзина с орхидеями',c:'p',p:3620,s:'Орхидея цимбидиум, эвкалипт, плетёная корзина',u:PX(18652863),f:LF('orchid',6)+'|'+SAFE,b:'Авторский'},
+{id:7,n:'Облако из шаров',c:'b',p:2400,s:'Гелиевые шары, лента, грузик',u:PX(17844823),f:LF('balloons',7)+'|'+SAFE,b:'Хит'},
+{id:8,n:'Букет невесты',c:'w',p:6500,s:'Пионовидные розы, лизиантус, зелень, атласная лента',u:PX(17844822),f:LF('wedding,bouquet',8)+'|'+SAFE,b:'Авторский'}];
+const C={all:'Все',a:'Авторские букеты',r:'Розы и хризантемы',b:'Гелиевые шары',p:'Подарки и декор',w:'Свадебная флористика'};
+const SZ={S:.75,M:1,L:1.4},SN={S:'компактный',M:'стандартный',L:'пышный'};
+const price=(p,s)=>Math.round(p.p*SZ[s]/10)*10;
+const RV=[['Татьяна И.','Не первый год заказываю цветы для мамы и сестры, находясь очень далеко от родных. Всегда всё проходит отлично, все пожелания учитываются.'],['Дарья Я.','Собирала букет флорист Юлия. Работа выполнена очень аккуратно, быстро, бережно, все пожелания учли.'],['Савелий А.','Большая благодарность вашей команде! От заказа до доставки всё прошло прекрасно.']];
+const VL=[['Васильевка',600],['Златоруновск',1000],['Локшино',1000],['Прилужье',1200],['Усть-Изыкчуль',1300],['Озеро Учум',1300],['Андроново',1400],['Крутояр',1400],['Сухоречинск',1400],['Терехта',1400],['Яга',1450],['Копьёво',1500],['Михайловка',1600],['Солгон',1800]];
+const $=s=>document.querySelector(s);
+const rub=n=>n.toLocaleString('ru-RU').replace(/\u00a0/g,' ')+' ₽';
+const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const BAG='<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>';
+const img=(p,cls='')=>`<img src="${p.u}" data-f="${p.f}" onerror="fb(this)" alt="${esc(p.n)}" loading="lazy" class="w-full h-full object-cover ${cls}">`;
+const PH='bg-gradient-to-br from-[#1B2E23] to-[#0D1712]';
+let cart={},cat='all',view='cart',last='',occ='День рождения';
+
+const adv=['Свежие цветы каждый день','Фото букета перед отправкой','Открытка в подарок','Бесплатная доставка от 3 000 ₽','Кэшбэк 3% с каждого заказа','Шары и мягкие игрушки в наличии'];
+$('#mq').innerHTML=[0,1].map(()=>`<div class="flex shrink-0">${adv.map(a=>`<span class="px-8 text-sm tracking-[.15em] uppercase text-[#F9F6F0]/80 whitespace-nowrap">${a}<span class="ml-16 text-[#D4AF37]">✦</span></span>`).join('')}</div>`).join('');
+$('#vill').innerHTML=VL.map(v=>`<span class="rounded-full border border-[#D4AF37]/25 px-3 py-1.5 text-xs text-[#F9F6F0]/85">${v[0]} · <span class="text-[#D4AF37]">${rub(v[1])}</span></span>`).join('');
+$('#rvs').innerHTML=RV.map(r=>`<figure class="rv card rounded-2xl p-7 flex flex-col"><div class="text-[#D4AF37] text-sm tracking-widest">★★★★★</div><blockquote class="text-sm text-[#F9F6F0]/85 mt-4 flex-1 leading-relaxed">${r[1]}</blockquote><figcaption class="text-xs font-semibold mt-6">${r[0]}<span class="block font-normal text-[#A8B0A6]">Отзыв ВКонтакте</span></figcaption></figure>`).join('');
+
+function tabs(){$('#tabs').innerHTML=Object.entries(C).map(([k,v])=>`<button data-c="${k}" class="tab ${k===cat?'on':''}">${v}</button>`).join('')}
+function grid(){$('#grid').innerHTML=P.filter(p=>cat==='all'||p.c===cat).map(p=>`<article class="group card rounded-2xl overflow-hidden flex flex-col hover:border-[#D4AF37]/60 transition duration-500 hover:-translate-y-1">
+<div data-q="${p.id}" class="relative aspect-[4/5] overflow-hidden ${PH} cursor-pointer" role="button" tabindex="0" aria-label="Быстрый просмотр: ${esc(p.n)}">
+${img(p,'transition duration-700 group-hover:scale-105')}
+<span class="absolute top-3 left-3 bg-[#D4AF37] text-[#0D1712] text-[10px] font-bold tracking-[.15em] uppercase px-3 py-1.5 rounded-full">${p.b}</span>
+<div class="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-[#0D1712]/60 to-transparent"></div></div>
+<div class="p-5 flex flex-col flex-1"><h3 class="font-hd text-xl font-semibold leading-tight">${p.n}</h3><p class="text-xs text-[#A8B0A6] mt-1.5 truncate">${p.s}</p>
+<div class="mt-auto pt-5"><div class="font-hd text-3xl text-[#D4AF37]"><span class="text-xs font-sans text-[#A8B0A6] mr-1">от</span>${rub(price(p,'S'))}</div>
+<button data-add="${p.id}" class="btn bo-g w-full mt-4 !py-3 !text-xs tracking-wider uppercase">${BAG}В корзину</button></div></div></article>`).join('')}
+$('#tabs').onclick=e=>{const b=e.target.closest('[data-c]');if(b){cat=b.dataset.c;tabs();grid()}};
+
+function modal(h){$('#mBody').innerHTML=h;$('#modal').classList.replace('hidden','flex')}
+function closeModal(){$('#modal').classList.replace('flex','hidden')}
+$('#mClose').onclick=closeModal;$('#modal').onclick=e=>{if(e.target.id==='modal')closeModal()};
+function qv(id,s='M'){const p=P.find(x=>x.id===id);
+modal(`<div class="grid md:grid-cols-2"><div class="aspect-[4/5] md:aspect-auto md:min-h-[480px] ${PH} md:rounded-l-2xl overflow-hidden">${img(p)}</div>
+<div class="p-7 flex flex-col"><p class="text-[11px] tracking-[.25em] uppercase text-[#D4AF37]">${C[p.c]}</p><h3 class="font-hd font-bold text-4xl mt-2">${p.n}</h3><p class="text-sm text-[#A8B0A6] mt-3">Состав: ${p.s}.</p><p class="text-xs text-[#A8B0A6]/70 mt-1">Точный состав и размер согласуются с флористом.</p>
+<h4 class="text-xs tracking-[.2em] uppercase text-[#A8B0A6] mt-7 mb-2">Размер</h4><div class="flex gap-2">${Object.keys(SZ).map(k=>`<button class="sz" aria-pressed="${k===s}" onclick="qv(${id},'${k}')"><b class="text-sm">${k}</b><span class="block text-[#A8B0A6] text-[11px]">${SN[k]}</span><span class="block mt-1 font-semibold">${rub(price(p,k))}</span></button>`).join('')}</div>
+<div class="mt-auto pt-8"><div class="flex justify-between items-end mb-4"><span class="text-sm text-[#A8B0A6]">Итого</span><span class="font-hd text-4xl text-[#D4AF37]">${rub(price(p,s))}</span></div>
+<button class="btn bg-g w-full" onclick="add(${id},'${s}');closeModal()">${BAG}В корзину</button></div></div></div>`)}
+$('#grid').onclick=e=>{const a=e.target.closest('[data-add]');if(a){add(+a.dataset.add,'S');return}const q=e.target.closest('[data-q]');if(q)qv(+q.dataset.q)};
+$('#grid').onkeydown=e=>{if(e.key==='Enter'&&e.target.dataset.q)qv(+e.target.dataset.q)};
+function policy(){modal(`<div class="p-8"><h3 class="font-hd text-3xl mb-4">Политика конфиденциальности</h3><div class="text-sm text-[#F9F6F0]/80 space-y-3"><p>Мы собираем имя и номер телефона, а также данные заказа (район, текст открытки, предпочитаемый мессенджер) только для того, чтобы связаться с вами и выполнить заказ.</p><p>Данные не передаются третьим лицам, кроме случаев, предусмотренных законом, и хранятся не дольше, чем необходимо для выполнения заказа.</p><p>Вы можете отозвать согласие и запросить удаление данных по телефону +7 (923) 345-45-33.</p><p class="text-xs text-[#A8B0A6]">Образец текста для демонстрации. Перед запуском его должен проверить юрист и оператор персональных данных (152-ФЗ).</p></div></div>`)}
+$('#polBtn2').onclick=policy;
+
+function add(id,s){const k=id+'_'+s;cart[k]=(cart[k]||0)+1;sync();view='cart';openCart()}
+const items=()=>Object.entries(cart).map(([k,q])=>{const[i,s]=k.split('_'),p=P.find(x=>x.id==i);return{k,p,s,q,t:price(p,s)*q}});
+const sum=()=>items().reduce((a,b)=>a+b.t,0),fee=()=>sum()>0&&sum()<3000?300:0;
+const sync=()=>$('#cartCount').textContent=Object.values(cart).reduce((a,b)=>a+b,0);
+function openCart(){$('#drawer').classList.remove('translate-x-full');$('#ov').classList.remove('hidden');drawer()}
+function closeCart(){$('#drawer').classList.add('translate-x-full');$('#ov').classList.add('hidden')}
+$('#cartBtn').onclick=openCart;$('#closeCart').onclick=closeCart;$('#ov').onclick=closeCart;
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();closeCart()}});
+
+function drawer(){const b=$('#drawerBody');
+if(view==='done'){b.innerHTML=`<div class="text-center"><div class="w-14 h-14 rounded-full bg-[#D4AF37] text-[#0D1712] grid place-items-center mx-auto text-2xl font-bold">✓</div><h3 class="font-hd text-3xl mt-4">Заявка сформирована</h3><p class="text-sm text-[#A8B0A6] mt-2">Скопируйте сообщение и отправьте менеджеру в выбранном мессенджере или позвоните. Сайт сам заказ не отправляет.</p></div>
+<textarea id="msg" readonly rows="11" class="fld mt-5 font-mono text-xs">${esc(last)}</textarea>
+<button id="copyMsg" class="btn bg-g w-full mt-3">Скопировать сообщение</button>
+<a href="tel:+79233454533" class="btn bo-g w-full mt-2">Позвонить +7 (923) 345-45-33</a>
+<a href="https://vk.com/club217558676" target="_blank" rel="noopener" class="btn bo-g w-full mt-2">Написать в группу ВКонтакте</a>
+<button id="again" class="w-full text-sm underline underline-offset-4 mt-4 text-[#A8B0A6]">Вернуться в каталог</button>`;
+$('#copyMsg').onclick=async()=>{try{await navigator.clipboard.writeText(last)}catch(e){$('#msg').select();document.execCommand('copy')}$('#copyMsg').textContent='Скопировано'};
+$('#again').onclick=()=>{view='cart';closeCart()};return}
+const it=items();
+if(!it.length){b.innerHTML='<p class="text-[#A8B0A6] text-sm">Корзина пуста. Выберите букет в каталоге.</p><a href="#catalog" onclick="closeCart()" class="btn bg-g mt-4">Перейти в каталог</a>';return}
+b.innerHTML=it.map(x=>`<div class="flex gap-3 items-center py-3 border-b border-[#D4AF37]/15"><div class="w-16 h-20 rounded-lg overflow-hidden ${PH} shrink-0">${img(x.p)}</div><div class="flex-1 min-w-0"><div class="font-semibold text-sm">${x.p.n} <span class="text-[#A8B0A6] font-normal">· ${x.s}</span></div><div class="text-xs text-[#D4AF37]">${rub(price(x.p,x.s))}</div>
+<div class="flex items-center gap-2 mt-2"><button data-d="${x.k}" class="w-7 h-7 rounded-full border border-[#D4AF37]/40 hover:bg-[#D4AF37]/15" aria-label="Меньше">−</button><span class="text-sm w-5 text-center">${x.q}</span><button data-u="${x.k}" class="w-7 h-7 rounded-full border border-[#D4AF37]/40 hover:bg-[#D4AF37]/15" aria-label="Больше">+</button><button data-x="${x.k}" class="ml-auto text-xs underline text-[#A8B0A6]">Удалить</button></div></div></div>`).join('')+
+`<form id="ord" class="mt-5 space-y-3" novalidate>
+<select name="area" class="fld" aria-label="Район"><option>г. Ужур</option><option>ЗАТО п. Солнечный</option></select>
+<input name="name" class="fld" placeholder="Ваше имя" autocomplete="name">
+<input name="phone" class="fld" type="tel" placeholder="Телефон" autocomplete="tel">
+<select name="mess" class="fld" aria-label="Мессенджер для связи"><option>MAX</option><option>Telegram</option><option>WhatsApp</option><option>Звонок</option></select>
+<textarea name="card" rows="2" class="fld" placeholder="Текст бесплатной открытки"></textarea>
+<div class="text-sm space-y-1 pt-2"><div class="flex justify-between text-[#A8B0A6]"><span>Товары</span><span>${rub(sum())}</span></div><div class="flex justify-between text-[#A8B0A6]"><span>Доставка</span><span>${fee()?rub(fee()):'бесплатно'}</span></div><div class="flex justify-between items-baseline pt-2 border-t border-[#D4AF37]/20"><span>Итого</span><span class="font-hd text-3xl text-[#D4AF37]">${rub(sum()+fee())}</span></div></div>
+<label class="flex gap-2 text-xs text-[#A8B0A6]"><input type="checkbox" name="ok" class="mt-0.5 accent-[#D4AF37]"><span>Согласен на обработку персональных данных (152-ФЗ). <button type="button" id="polBtn" class="underline text-[#D4AF37]">Политика конфиденциальности</button></span></label>
+<p id="err" class="text-xs text-red-400 hidden"></p><button class="btn bg-g w-full">Оформить заказ</button></form>`;
+$('#polBtn').onclick=policy;
+$('#ord').onsubmit=e=>{e.preventDefault();const f=e.target,v=n=>f[n].value.trim(),er=$('#err');let m='';
+if(v('name').length<2)m='Укажите имя.';else if(v('phone').replace(/\D/g,'').length<10)m='Укажите телефон полностью.';else if(!f.ok.checked)m='Необходимо согласие на обработку персональных данных.';
+if(m){er.textContent=m;er.classList.remove('hidden');return}
+last=`Заказ ELITE GARDEN (демо-сайт)\n`+items().map(x=>`• ${x.p.n}, размер ${x.s} × ${x.q} — ${rub(x.t)}`).join('\n')+`\n\nТовары: ${rub(sum())}\nДоставка: ${fee()?rub(fee()):'бесплатно'}\nИтого: ${rub(sum()+fee())}\n\nРайон: ${v('area')}\nИмя: ${v('name')}\nТелефон: ${v('phone')}\nСвязь: ${v('mess')}\nОткрытка: ${v('card')||'не нужна'}\nСогласие на обработку персональных данных: да`;
+cart={};sync();view='done';drawer()}}
+$('#drawerBody').onclick=e=>{const d=e.target.dataset;if(d.u)cart[d.u]++;else if(d.d){if(--cart[d.d]<1)delete cart[d.d]}else if(d.x)delete cart[d.x];else return;sync();drawer()};
+
+const OC=[['День рождения','Яркие и радостные'],['Романтика','Розы и нежность'],['Свадьба','Для невесты и гостей'],['Просто порадовать','Без повода']];
+const bud=$('#bud');
+function occs(){$('#occ').innerHTML=OC.map(o=>`<button class="sel" data-o="${o[0]}" aria-pressed="${o[0]===occ}"><b class="font-hd text-lg block">${o[0]}</b><span class="text-xs text-[#A8B0A6]">${o[1]}</span></button>`).join('')}
+function pick(){const B=+bud.value;$('#budOut').textContent=rub(B);
+const best=p=>['L','M','S'].find(s=>price(p,s)<=B);
+let l=P.filter(p=>p.c!=='b'&&best(p));
+if(occ==='Свадьба')l=l.filter(p=>p.c==='w'||p.c==='a');else if(occ==='Романтика')l=l.filter(p=>p.c==='r');
+l=l.sort((a,b)=>(B-price(a,best(a)))-(B-price(b,best(b)))).slice(0,3);
+const t=`Здравствуйте! Хочу подобрать букет.\nПовод: ${occ}\nБюджет: до ${rub(B)}\nРайон доставки: `;
+$('#pickRes').innerHTML=`<div class="glass rounded-2xl p-5 sm:p-8"><p class="text-xs tracking-[.2em] uppercase text-[#A8B0A6] mb-5">Подходящие варианты</p>
+<div class="grid sm:grid-cols-3 gap-4">${l.length?l.map(p=>{const s=best(p);return `<div class="card rounded-xl overflow-hidden"><div class="aspect-[4/3] ${PH}">${img(p)}</div><div class="p-4"><div class="font-hd text-lg">${p.n}</div><div class="text-xs text-[#A8B0A6]">Размер ${s} · <span class="text-[#D4AF37] font-semibold">${rub(price(p,s))}</span></div><button class="btn bo-g w-full !py-2 !text-xs mt-3" onclick="add(${p.id},'${s}')">${BAG}В корзину</button></div></div>`}).join(''):'<p class="text-sm text-[#A8B0A6] sm:col-span-3">Для такого бюджета и повода лучше обсудить вариант с флористом.</p>'}</div>
+<div class="flex flex-wrap gap-3 mt-7"><button id="cpReq" class="btn bg-g">Скопировать заявку флористу</button><a href="tel:+79233454533" class="btn bo-g">Позвонить</a><a href="https://vk.com/club217558676" target="_blank" rel="noopener" class="btn bo-g">Написать в ВК</a></div></div>`;
+$('#cpReq').onclick=async()=>{try{await navigator.clipboard.writeText(t)}catch(_){}$('#cpReq').textContent='Заявка скопирована'}}
+$('#occ').onclick=e=>{const o=e.target.closest('[data-o]');if(o){occ=o.dataset.o;occs();pick()}};
+bud.oninput=pick;
+
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.08});
+tabs();grid();occs();pick();document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
